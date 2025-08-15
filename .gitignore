@@ -1,0 +1,17 @@
+# PyCharm / IntelliJ
+.idea/
+
+# Arquivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
